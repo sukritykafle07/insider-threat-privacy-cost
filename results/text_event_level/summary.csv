@@ -1,0 +1,5 @@
+model,folds,auprc_mean,auprc_sd,chance_mean,auroc_mean,precision,recall,f1,recall_s2,recall_s3,insiders_found,insiders_in_test
+distilbert,15,0.3286,0.0293,0.005,0.9909,0.1958,0.9693,0.3251,0.9678,1.0,120,120
+distilbert_masked,15,0.3227,0.0525,0.005,0.9908,0.1964,0.9681,0.3258,0.9683,0.9667,119,120
+tfidf,15,0.2056,0.0163,0.005,0.9894,0.1903,0.9837,0.3184,0.9858,0.9333,119,120
+tfidf_masked,15,0.191,0.0178,0.005,0.9891,0.1938,0.9906,0.3238,0.991,0.9833,120,120

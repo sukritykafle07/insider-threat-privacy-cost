@@ -1,0 +1,13 @@
+# Core (everything except the DistilBERT experiment)
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+torch>=2.2
+opacus==1.6.0          # DP-SGD; the thesis used 1.6.0
+matplotlib>=3.8
+vaderSentiment==3.3.2  # email sentiment features
+pytest>=8
+
+# Only for scripts/08_text_event_level.py (needs a CUDA GPU)
+# transformers>=4.40

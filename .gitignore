@@ -1,0 +1,24 @@
+# Dataset and anything derived per user: never commit
+data/*
+!data/README.md
+*.pkl
+*.npz
+oof_predictions.csv
+test_predictions.csv
+user_text_scores.csv
+masked_words.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

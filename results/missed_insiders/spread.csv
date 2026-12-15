@@ -1,0 +1,5 @@
+,max |z| (median user),features with |z|>1 (median user),features with |z|>3 (median user)
+S1 insiders (all),22.617,6.5,2.0
+S2 caught by FedAvg IID,7.916,7.5,2.0
+S2 RF-only (missed by Fed),1.875,6.0,0.0
+S3 insiders (all),11.211,7.0,2.5

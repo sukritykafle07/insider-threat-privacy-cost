@@ -1,0 +1,4 @@
+comparison,n,mean_diff,a_better,p_raw,p_holm
+distilbert vs tfidf,15,0.123,15,6.103515625e-05,0.0002
+tfidf vs tfidf_masked,15,0.0145,14,0.00018310546875,0.0004
+distilbert vs distilbert_masked,15,0.0059,5,0.93408203125,0.9341

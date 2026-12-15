@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "insider-privacy"
+version = "1.0.0"
+description = "Measuring the cost of federated learning and differential privacy for insider threat detection (CERT r4.2)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Sukriti Kafle" }]
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "torch", "opacus==1.6.0",
+                "matplotlib", "vaderSentiment"]
+
+[project.optional-dependencies]
+text = ["transformers>=4.40"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+filterwarnings = ["ignore::UserWarning"]

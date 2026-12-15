@@ -1,0 +1,41 @@
+source,condition,s1_pooled,s2_pooled,s3_pooled,s2_old_mean,s1_old_mean,s3_old_mean
+Table 4.4 (main),DP-SGD MLP ε=1,0.111,0.122,0.1,,,
+Table 4.4 (main),DP-SGD MLP ε=2,0.189,0.0,0.0,,,
+Table 4.4 (main),DP-SGD MLP ε=4,0.8,0.011,0.033,,,
+Table 4.4 (main),DP-SGD MLP ε=8,0.989,0.033,0.167,,,
+Table 4.4 (main),DP-SGD MLP ε=∞ (clip only),1.0,0.489,0.467,,,
+Table 4.4 (main),FedAvg Dirichlet,0.778,0.011,0.033,,,
+Table 4.4 (main),FedAvg Dirichlet (weighted),0.9,0.044,0.133,,,
+Table 4.4 (main),FedAvg IID,0.967,0.1,0.267,,,
+Table 4.4 (main),FedAvg IID (weighted),0.978,0.111,0.333,,,
+Table 4.4 (main),FedAvg IID + NLP,0.978,0.089,0.333,,,
+Table 4.4 (main),FedAvg LDAP,0.989,0.156,0.267,,,
+Table 4.4 (main),FedAvg LDAP (weighted),0.989,0.267,0.367,,,
+Table 4.4 (main),FedProx Dirichlet,0.867,0.011,0.1,,,
+Table 4.4 (main),FedProx LDAP,1.0,0.189,0.267,,,
+Table 4.4 (main),MLP centralised,0.989,0.511,0.5,,,
+Table 4.4 (main),MLP centralised (weighted),1.0,0.611,0.467,,,
+Table 4.4 (main),RF centralised,0.989,0.867,0.767,,,
+Table 4.2 (budget),FedAvg IID R50 E2,,0.1,,0.1,,
+Table 4.2 (budget),FedAvg IID R300 E2,,0.167,,0.176,,
+Table 4.2 (budget),FedAvg IID R100 E10,,0.322,,0.318,,
+Table 4.2 (budget),FedAvg LDAP R50 E2,,0.156,,0.166,,
+Table 4.2 (budget),FedAvg LDAP R300 E2,,0.478,,0.478,,
+Table 4.2 (budget),MLP central 5 ep,,0.122,,0.127,,
+Table 4.2 (budget),MLP central 25 ep,,0.378,,0.384,,
+Table 4.2 (budget),MLP central 100 ep,,0.511,,0.514,,
+Table 4.6 (rates),RF centralised (orig),0.989,0.867,0.767,0.88,0.99,0.808
+Table 4.6 (rates),RF centralised (rates),1.0,0.778,0.633,0.777,1.0,0.628
+Table 4.6 (rates),RF centralised (rates+tenure),0.989,0.933,0.867,0.94,0.99,0.846
+Table 4.6 (rates),MLP centralised (rates),1.0,0.322,0.367,0.335,1.0,0.365
+Table 4.6 (rates),FedAvg LDAP R300 (rates),1.0,0.322,0.0,0.323,1.0,0.0
+Table 4.6 (rates),DP clip only (rates),1.0,0.411,0.467,0.403,1.0,0.494
+Table 4.6 (rates),DP ε=8 (rates),0.967,0.011,0.033,0.013,0.952,0.038
+Table 4.11 (text),RF centralised,0.989,0.867,0.767,0.88,0.99,0.808
+Table 4.11 (text),MLP centralised,0.989,0.511,0.5,0.514,0.99,0.506
+Table 4.11 (text),FedAvg IID,0.967,0.1,0.267,0.1,0.965,0.244
+Table 4.11 (text),FedAvg LDAP,0.989,0.156,0.267,0.166,0.992,0.256
+Table 4.11 (text),RF centralised + text,0.989,0.9,0.733,0.91,0.99,0.782
+Table 4.11 (text),MLP centralised + text,1.0,0.633,0.5,0.622,1.0,0.506
+Table 4.11 (text),FedAvg IID + text,0.967,0.122,0.3,0.115,0.959,0.34
+Table 4.11 (text),FedAvg LDAP + text,0.978,0.244,0.233,0.254,0.969,0.231

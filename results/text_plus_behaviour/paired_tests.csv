@@ -1,0 +1,5 @@
+comparison,n,auprc_diff,text_better,recall_s2_diff,p_raw,p_holm
+RF centralised + text vs RF centralised,15,0.0071,8,0.029,0.23466838675492585,0.4693
+MLP centralised + text vs MLP centralised,15,0.0266,11,0.109,0.01806640625,0.0723
+FedAvg IID + text vs FedAvg IID,15,-0.0127,6,0.015,0.42120361328125,0.4693
+FedAvg LDAP + text vs FedAvg LDAP,15,0.0139,10,0.088,0.10699462890625,0.321
